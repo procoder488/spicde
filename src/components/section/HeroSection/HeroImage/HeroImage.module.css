@@ -1,0 +1,28 @@
+.heroImage {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  animation: imageContainer 1s ease;
+}
+
+.image {
+  padding-top: 5%;
+  width: 650px;
+  object-fit: contain;
+
+  animation: heroReveal 0.9s ease-out;
+}
+
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translatex(-200px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) ;
+  }
+}
